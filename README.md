@@ -16,7 +16,6 @@ Copy a skill folder into `~/.claude/skills/` (or clone this repo there), then ty
 | [ui-check](ui-check/SKILL.md) | Verify a UI/CSS change in a real browser at the project's target widths and fix what fails. |
 | [grill-handoff](grill-handoff/SKILL.md) | Interview you about the session to keep what matters, then write a handoff document. |
 | [tldr](tldr/SKILL.md) | A 2-4 line status of the current task. |
-| [handoff](handoff/SKILL.md) | Write a handoff document for the next session. Modified from Matt Pocock's ([notice](handoff/NOTICE.md)). |
 
 ## Skills I use from other people
 
