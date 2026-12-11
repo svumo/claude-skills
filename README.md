@@ -29,3 +29,9 @@ Some of the skills above call these, and I use them often. Install them from the
 - [wayfinder](https://github.com/mattpocock/skills/blob/main/skills/engineering/wayfinder/SKILL.md): plan work too big for one session.
 - [research](https://github.com/mattpocock/skills/blob/main/skills/engineering/research/SKILL.md): investigate a question against primary sources.
 - [domain-modeling](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md): keep a project's glossary and ADRs current.
+
+[Lauren Tan (poteto)](https://github.com/poteto), from [pstack](https://github.com/cursor/plugins/tree/main/pstack) (MIT):
+
+- [architect](https://github.com/cursor/plugins/blob/main/pstack/skills/architect/SKILL.md): sketch types, signatures and module structure before writing code.
+- [how](https://github.com/cursor/plugins/blob/main/pstack/skills/how/SKILL.md): walk through how code works and where something should live.
+- [in-your-own-words](https://github.com/cursor/plugins/blob/main/pstack/skills/in-your-own-words/SKILL.md): restate the goal before starting, so a wrong reading surfaces early.
