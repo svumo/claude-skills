@@ -4,6 +4,7 @@
 !/.gitignore
 !/README.md
 !/grill-handoff/
+!/handoff/
 !/improve-codebase-security/
 !/ship/
 !/stale-docs/

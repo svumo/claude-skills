@@ -16,5 +16,17 @@ Copy a skill folder into `~/.claude/skills/` (or clone this repo there), then ty
 | [ui-check](ui-check/SKILL.md) | Verify a UI/CSS change in a real browser at the project's target widths and fix what fails. |
 | [grill-handoff](grill-handoff/SKILL.md) | Interview you about the session to keep what matters, then write a handoff document. |
 | [tldr](tldr/SKILL.md) | A 2-4 line status of the current task. |
+| [handoff](handoff/SKILL.md) | Write a handoff document for the next session. Modified from Matt Pocock's ([notice](handoff/NOTICE.md)). |
 
-Some skills call others (`grilling`, `codebase-design`, `domain-modeling`, `handoff`) from [mattpocock/skills](https://github.com/mattpocock/skills).
+## Skills I use from other people
+
+Some of the skills above call these, and I use them often. Install them from the source so you get the latest versions.
+
+[Matt Pocock](https://github.com/mattpocock), from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT):
+
+- [grilling](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md): interview you until a plan is fully thought through.
+- [codebase-design](https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md): shared vocabulary for deep modules, seams and interfaces.
+- [improve-codebase-architecture](https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md): find deepening refactors and present them as a report. `improve-codebase-security` is modelled on it.
+- [wayfinder](https://github.com/mattpocock/skills/blob/main/skills/engineering/wayfinder/SKILL.md): plan work too big for one session.
+- [research](https://github.com/mattpocock/skills/blob/main/skills/engineering/research/SKILL.md): investigate a question against primary sources.
+- [domain-modeling](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md): keep a project's glossary and ADRs current.
