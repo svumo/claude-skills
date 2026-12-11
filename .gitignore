@@ -1,0 +1,11 @@
+# This folder also holds installed third-party skills (AWS, mattpocock copies, graphify, REA).
+# Only skills listed below are published. To publish a new one, add a "!/<name>/" line.
+/*
+!/.gitignore
+!/README.md
+!/grill-handoff/
+!/improve-codebase-security/
+!/ship/
+!/stale-docs/
+!/tldr/
+!/ui-check/

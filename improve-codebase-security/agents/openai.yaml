@@ -1,0 +1,5 @@
+interface:
+  display_name: "Improve Codebase Security"
+  short_description: "Find, grill and ship security hardening"
+policy:
+  allow_implicit_invocation: false

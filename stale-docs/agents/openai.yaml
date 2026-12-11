@@ -1,0 +1,3 @@
+interface:
+  display_name: "Stale docs"
+  short_description: "Grill through stale docs, memories and comments, then delete them"
